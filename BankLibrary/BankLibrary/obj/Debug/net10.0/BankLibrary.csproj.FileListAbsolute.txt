@@ -1,0 +1,12 @@
+C:\C# проекты\BankSolution\BankLibrary\BankLibrary\obj\Debug\net10.0\BankLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\C# проекты\BankSolution\BankLibrary\BankLibrary\obj\Debug\net10.0\BankLibrary.AssemblyInfoInputs.cache
+C:\C# проекты\BankSolution\BankLibrary\BankLibrary\obj\Debug\net10.0\BankLibrary.AssemblyInfo.cs
+C:\C# проекты\BankSolution\BankLibrary\BankLibrary\obj\Debug\net10.0\BankLibrary.csproj.CoreCompileInputs.cache
+C:\C# проекты\BankSolution\BankLibrary\BankLibrary\bin\Debug\net10.0\BankLibrary.deps.json
+C:\C# проекты\BankSolution\BankLibrary\BankLibrary\bin\Debug\net10.0\BankLibrary.dll
+C:\C# проекты\BankSolution\BankLibrary\BankLibrary\bin\Debug\net10.0\BankLibrary.pdb
+C:\C# проекты\BankSolution\BankLibrary\BankLibrary\obj\Debug\net10.0\BankLibrary.dll
+C:\C# проекты\BankSolution\BankLibrary\BankLibrary\obj\Debug\net10.0\refint\BankLibrary.dll
+C:\C# проекты\BankSolution\BankLibrary\BankLibrary\obj\Debug\net10.0\BankLibrary.pdb
+C:\C# проекты\BankSolution\BankLibrary\BankLibrary\obj\Debug\net10.0\ref\BankLibrary.dll
+C:\C# проекты\BankSolution\BankLibrary\BankLibrary\obj\Debug\net10.0\BankLibrary.csproj.AssemblyReference.cache

@@ -1,0 +1,647 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|c:\\c# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\banksolution\\banklibrary\\banklibrary\\models\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|solutionrelative:banklibrary\\banklibrary\\models\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|c:\\c# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\banksolution\\banklibrary\\banklibrary\\data\\\u0441onfigurations\\bankaccountconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|solutionrelative:banklibrary\\banklibrary\\data\\\u0441onfigurations\\bankaccountconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|c:\\c# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\banksolution\\banklibrary\\banklibrary\\models\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|solutionrelative:banklibrary\\banklibrary\\models\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|c:\\c# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\banksolution\\banklibrary\\banklibrary\\models\\application.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|solutionrelative:banklibrary\\banklibrary\\models\\application.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|c:\\c# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\banksolution\\banklibrary\\banklibrary\\data\\\u0441onfigurations\\bankcardconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|solutionrelative:banklibrary\\banklibrary\\data\\\u0441onfigurations\\bankcardconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|c:\\c# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\banksolution\\banklibrary\\banklibrary\\models\\statushistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|solutionrelative:banklibrary\\banklibrary\\models\\statushistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|c:\\c# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\banksolution\\banklibrary\\banklibrary\\data\\\u0441onfigurations\\applicationconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|solutionrelative:banklibrary\\banklibrary\\data\\\u0441onfigurations\\applicationconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|c:\\c# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\banksolution\\banklibrary\\banklibrary\\data\\\u0441onfigurations\\addresconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|solutionrelative:banklibrary\\banklibrary\\data\\\u0441onfigurations\\addresconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|c:\\c# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\banksolution\\banklibrary\\banklibrary\\models\\branch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|solutionrelative:banklibrary\\banklibrary\\models\\branch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|c:\\c# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\banksolution\\banklibrary\\banklibrary\\models\\document.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|solutionrelative:banklibrary\\banklibrary\\models\\document.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|c:\\c# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\banksolution\\banklibrary\\banklibrary\\models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|solutionrelative:banklibrary\\banklibrary\\models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|c:\\c# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\banksolution\\banklibrary\\banklibrary\\data\\\u0441onfigurations\\adminconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|solutionrelative:banklibrary\\banklibrary\\data\\\u0441onfigurations\\adminconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|c:\\c# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\banksolution\\banklibrary\\banklibrary\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|solutionrelative:banklibrary\\banklibrary\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|c:\\c# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\banksolution\\banklibrary\\banklibrary\\models\\bankcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|solutionrelative:banklibrary\\banklibrary\\models\\bankcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|c:\\c# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\banksolution\\banklibrary\\banklibrary\\models\\loan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|solutionrelative:banklibrary\\banklibrary\\models\\loan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|c:\\c# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\banksolution\\banklibrary\\banklibrary\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|solutionrelative:banklibrary\\banklibrary\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|c:\\c# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\banksolution\\banklibrary\\banklibrary\\data\\dataformodels\\enum\\theissuingbank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|solutionrelative:banklibrary\\banklibrary\\data\\dataformodels\\enum\\theissuingbank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|c:\\c# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\banksolution\\banklibrary\\banklibrary\\data\\dataformodels\\enum\\statustransaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|solutionrelative:banklibrary\\banklibrary\\data\\dataformodels\\enum\\statustransaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|c:\\c# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\banksolution\\banklibrary\\banklibrary\\data\\dataformodels\\enum\\notificationtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|solutionrelative:banklibrary\\banklibrary\\data\\dataformodels\\enum\\notificationtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|c:\\c# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\banksolution\\banklibrary\\banklibrary\\data\\dataformodels\\enum\\credittype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|solutionrelative:banklibrary\\banklibrary\\data\\dataformodels\\enum\\credittype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|c:\\c# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\banksolution\\banklibrary\\banklibrary\\data\\dataformodels\\enum\\typeofpaymentsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|solutionrelative:banklibrary\\banklibrary\\data\\dataformodels\\enum\\typeofpaymentsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|c:\\c# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\banksolution\\banklibrary\\banklibrary\\models\\personaldata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|solutionrelative:banklibrary\\banklibrary\\models\\personaldata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|c:\\c# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\banksolution\\banklibrary\\banklibrary\\models\\productoffer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|solutionrelative:banklibrary\\banklibrary\\models\\productoffer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|c:\\c# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\banksolution\\banklibrary\\banklibrary\\models\\passportdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|solutionrelative:banklibrary\\banklibrary\\models\\passportdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|c:\\c# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\banksolution\\banklibrary\\banklibrary\\models\\loanpayments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|solutionrelative:banklibrary\\banklibrary\\models\\loanpayments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|c:\\c# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\banksolution\\banklibrary\\banklibrary\\data\\dataformodels\\enum\\statuscredit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|solutionrelative:banklibrary\\banklibrary\\data\\dataformodels\\enum\\statuscredit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|c:\\c# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\banksolution\\banklibrary\\banklibrary\\models\\deposit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|solutionrelative:banklibrary\\banklibrary\\models\\deposit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|c:\\c# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\banksolution\\banklibrary\\banklibrary\\data\\dataformodels\\enum\\typeproductoffer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|solutionrelative:banklibrary\\banklibrary\\data\\dataformodels\\enum\\typeproductoffer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|c:\\c# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\banksolution\\banklibrary\\banklibrary\\data\\dataformodels\\enum\\typeofdepodit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|solutionrelative:banklibrary\\banklibrary\\data\\dataformodels\\enum\\typeofdepodit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|c:\\c# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\banksolution\\banklibrary\\banklibrary\\data\\dataformodels\\enum\\transactiontype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|solutionrelative:banklibrary\\banklibrary\\data\\dataformodels\\enum\\transactiontype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|c:\\c# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\banksolution\\banklibrary\\banklibrary\\data\\dataformodels\\enum\\themethodofinterestaccrual.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|solutionrelative:banklibrary\\banklibrary\\data\\dataformodels\\enum\\themethodofinterestaccrual.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|c:\\c# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\banksolution\\banklibrary\\banklibrary\\data\\dataformodels\\enum\\frequencyofinterestpayments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|solutionrelative:banklibrary\\banklibrary\\data\\dataformodels\\enum\\frequencyofinterestpayments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|c:\\c# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\banksolution\\banklibrary\\banklibrary\\data\\dataformodels\\enum\\documenttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|solutionrelative:banklibrary\\banklibrary\\data\\dataformodels\\enum\\documenttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|c:\\c# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\banksolution\\banklibrary\\banklibrary\\data\\dataformodels\\enum\\currencycode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|solutionrelative:banklibrary\\banklibrary\\data\\dataformodels\\enum\\currencycode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|c:\\c# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\banksolution\\banklibrary\\banklibrary\\data\\dataformodels\\enum\\codeofthebankdivision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|solutionrelative:banklibrary\\banklibrary\\data\\dataformodels\\enum\\codeofthebankdivision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|c:\\c# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\banksolution\\banklibrary\\banklibrary\\data\\dataformodels\\enum\\balanceaccountnumbertype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|solutionrelative:banklibrary\\banklibrary\\data\\dataformodels\\enum\\balanceaccountnumbertype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|c:\\c# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\banksolution\\banklibrary\\banklibrary\\banklibrary.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{343687BA-5212-D12E-1BB6-8508126AB686}|BankLibrary\\BankLibrary\\BankLibrary.csproj|solutionrelative:banklibrary\\banklibrary\\banklibrary.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1705866521:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1697821048:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BankAccountConfiguration.cs",
+              "DocumentMoniker": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Data\\\u0421onfigurations\\BankAccountConfiguration.cs",
+              "RelativeDocumentMoniker": "BankLibrary\\BankLibrary\\Data\\\u0421onfigurations\\BankAccountConfiguration.cs",
+              "ToolTip": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Data\\\u0421onfigurations\\BankAccountConfiguration.cs",
+              "RelativeToolTip": "BankLibrary\\BankLibrary\\Data\\\u0421onfigurations\\BankAccountConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T19:42:33.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Application.cs",
+              "DocumentMoniker": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Models\\Application.cs",
+              "RelativeDocumentMoniker": "BankLibrary\\BankLibrary\\Models\\Application.cs",
+              "ToolTip": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Models\\Application.cs",
+              "RelativeToolTip": "BankLibrary\\BankLibrary\\Models\\Application.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAiwCoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T19:55:38.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BankCardConfiguration.cs",
+              "DocumentMoniker": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Data\\\u0421onfigurations\\BankCardConfiguration.cs",
+              "RelativeDocumentMoniker": "BankLibrary\\BankLibrary\\Data\\\u0421onfigurations\\BankCardConfiguration.cs",
+              "ToolTip": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Data\\\u0421onfigurations\\BankCardConfiguration.cs",
+              "RelativeToolTip": "BankLibrary\\BankLibrary\\Data\\\u0421onfigurations\\BankCardConfiguration.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAgwBIAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T14:47:07.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BankAccount.cs",
+              "DocumentMoniker": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Models\\BankAccount.cs",
+              "RelativeDocumentMoniker": "BankLibrary\\BankLibrary\\Models\\BankAccount.cs",
+              "ToolTip": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Models\\BankAccount.cs",
+              "RelativeToolTip": "BankLibrary\\BankLibrary\\Models\\BankAccount.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABYAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T19:57:18.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AddresConfiguration.cs",
+              "DocumentMoniker": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Data\\\u0421onfigurations\\AddresConfiguration.cs",
+              "RelativeDocumentMoniker": "BankLibrary\\BankLibrary\\Data\\\u0421onfigurations\\AddresConfiguration.cs",
+              "ToolTip": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Data\\\u0421onfigurations\\AddresConfiguration.cs",
+              "RelativeToolTip": "BankLibrary\\BankLibrary\\Data\\\u0421onfigurations\\AddresConfiguration.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T18:07:51.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StatusHistory.cs",
+              "DocumentMoniker": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Models\\StatusHistory.cs",
+              "RelativeDocumentMoniker": "BankLibrary\\BankLibrary\\Models\\StatusHistory.cs",
+              "ToolTip": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Models\\StatusHistory.cs",
+              "RelativeToolTip": "BankLibrary\\BankLibrary\\Models\\StatusHistory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T20:10:37.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Branch.cs",
+              "DocumentMoniker": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Models\\Branch.cs",
+              "RelativeDocumentMoniker": "BankLibrary\\BankLibrary\\Models\\Branch.cs",
+              "ToolTip": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Models\\Branch.cs",
+              "RelativeToolTip": "BankLibrary\\BankLibrary\\Models\\Branch.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABsAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T20:40:30.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Document.cs",
+              "DocumentMoniker": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Models\\Document.cs",
+              "RelativeDocumentMoniker": "BankLibrary\\BankLibrary\\Models\\Document.cs",
+              "ToolTip": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Models\\Document.cs",
+              "RelativeToolTip": "BankLibrary\\BankLibrary\\Models\\Document.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB4AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T20:05:46.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Address.cs",
+              "DocumentMoniker": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Models\\Address.cs",
+              "RelativeDocumentMoniker": "BankLibrary\\BankLibrary\\Models\\Address.cs",
+              "ToolTip": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Models\\Address.cs",
+              "RelativeToolTip": "BankLibrary\\BankLibrary\\Models\\Address.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAcwBgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T15:55:01.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ApplicationConfiguration.cs",
+              "DocumentMoniker": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Data\\\u0421onfigurations\\ApplicationConfiguration.cs",
+              "RelativeDocumentMoniker": "BankLibrary\\BankLibrary\\Data\\\u0421onfigurations\\ApplicationConfiguration.cs",
+              "ToolTip": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Data\\\u0421onfigurations\\ApplicationConfiguration.cs",
+              "RelativeToolTip": "BankLibrary\\BankLibrary\\Data\\\u0421onfigurations\\ApplicationConfiguration.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAwwEoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T16:03:03.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Models\\Admin.cs",
+              "RelativeDocumentMoniker": "BankLibrary\\BankLibrary\\Models\\Admin.cs",
+              "ToolTip": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Models\\Admin.cs",
+              "RelativeToolTip": "BankLibrary\\BankLibrary\\Models\\Admin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T19:55:10.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AdminConfiguration.cs",
+              "DocumentMoniker": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Data\\\u0421onfigurations\\AdminConfiguration.cs",
+              "RelativeDocumentMoniker": "BankLibrary\\BankLibrary\\Data\\\u0421onfigurations\\AdminConfiguration.cs",
+              "ToolTip": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Data\\\u0421onfigurations\\AdminConfiguration.cs",
+              "RelativeToolTip": "BankLibrary\\BankLibrary\\Data\\\u0421onfigurations\\AdminConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T15:03:34.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Client.cs",
+              "DocumentMoniker": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Models\\Client.cs",
+              "RelativeDocumentMoniker": "BankLibrary\\BankLibrary\\Models\\Client.cs",
+              "ToolTip": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Models\\Client.cs",
+              "RelativeToolTip": "BankLibrary\\BankLibrary\\Models\\Client.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAcwEsAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T19:59:49.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BankCard.cs",
+              "DocumentMoniker": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Models\\BankCard.cs",
+              "RelativeDocumentMoniker": "BankLibrary\\BankLibrary\\Models\\BankCard.cs",
+              "ToolTip": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Models\\BankCard.cs",
+              "RelativeToolTip": "BankLibrary\\BankLibrary\\Models\\BankCard.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAcwBsAAABzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T19:59:02.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "StatusTransaction.cs",
+              "DocumentMoniker": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\StatusTransaction.cs",
+              "RelativeDocumentMoniker": "BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\StatusTransaction.cs",
+              "ToolTip": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\StatusTransaction.cs",
+              "RelativeToolTip": "BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\StatusTransaction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T16:48:28.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TheIssuingBank.cs",
+              "DocumentMoniker": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\TheIssuingBank.cs",
+              "RelativeDocumentMoniker": "BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\TheIssuingBank.cs",
+              "ToolTip": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\TheIssuingBank.cs",
+              "RelativeToolTip": "BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\TheIssuingBank.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T16:49:39.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Loan.cs",
+              "DocumentMoniker": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Models\\Loan.cs",
+              "RelativeDocumentMoniker": "BankLibrary\\BankLibrary\\Models\\Loan.cs",
+              "ToolTip": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Models\\Loan.cs",
+              "RelativeToolTip": "BankLibrary\\BankLibrary\\Models\\Loan.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAIwD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T20:00:37.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Models\\Transaction.cs",
+              "RelativeDocumentMoniker": "BankLibrary\\BankLibrary\\Models\\Transaction.cs",
+              "ToolTip": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Models\\Transaction.cs",
+              "RelativeToolTip": "BankLibrary\\BankLibrary\\Models\\Transaction.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAkwBgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T20:11:26.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "NotificationType.cs",
+              "DocumentMoniker": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\NotificationType.cs",
+              "RelativeDocumentMoniker": "BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\NotificationType.cs",
+              "ToolTip": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\NotificationType.cs",
+              "RelativeToolTip": "BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\NotificationType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T16:46:29.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CreditType.cs",
+              "DocumentMoniker": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\CreditType.cs",
+              "RelativeDocumentMoniker": "BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\CreditType.cs",
+              "ToolTip": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\CreditType.cs",
+              "RelativeToolTip": "BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\CreditType.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T16:41:57.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "TypeOfPaymentSystem.cs",
+              "DocumentMoniker": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\TypeOfPaymentSystem.cs",
+              "RelativeDocumentMoniker": "BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\TypeOfPaymentSystem.cs",
+              "ToolTip": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\TypeOfPaymentSystem.cs",
+              "RelativeToolTip": "BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\TypeOfPaymentSystem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T19:52:51.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "PassportData.cs",
+              "DocumentMoniker": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Models\\PassportData.cs",
+              "RelativeDocumentMoniker": "BankLibrary\\BankLibrary\\Models\\PassportData.cs",
+              "ToolTip": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Models\\PassportData.cs",
+              "RelativeToolTip": "BankLibrary\\BankLibrary\\Models\\PassportData.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAxwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T20:07:02.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ProductOffer.cs",
+              "DocumentMoniker": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Models\\ProductOffer.cs",
+              "RelativeDocumentMoniker": "BankLibrary\\BankLibrary\\Models\\ProductOffer.cs",
+              "ToolTip": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Models\\ProductOffer.cs",
+              "RelativeToolTip": "BankLibrary\\BankLibrary\\Models\\ProductOffer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T20:09:55.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "PersonalData.cs",
+              "DocumentMoniker": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Models\\PersonalData.cs",
+              "RelativeDocumentMoniker": "BankLibrary\\BankLibrary\\Models\\PersonalData.cs",
+              "ToolTip": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Models\\PersonalData.cs",
+              "RelativeToolTip": "BankLibrary\\BankLibrary\\Models\\PersonalData.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAswCsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T20:08:01.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "LoanPayments.cs",
+              "DocumentMoniker": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Models\\LoanPayments.cs",
+              "RelativeDocumentMoniker": "BankLibrary\\BankLibrary\\Models\\LoanPayments.cs",
+              "ToolTip": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Models\\LoanPayments.cs",
+              "RelativeToolTip": "BankLibrary\\BankLibrary\\Models\\LoanPayments.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwBQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T20:43:28.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "StatusCredit.cs",
+              "DocumentMoniker": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\StatusCredit.cs",
+              "RelativeDocumentMoniker": "BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\StatusCredit.cs",
+              "ToolTip": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\StatusCredit.cs",
+              "RelativeToolTip": "BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\StatusCredit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T16:47:40.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Deposit.cs",
+              "DocumentMoniker": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Models\\Deposit.cs",
+              "RelativeDocumentMoniker": "BankLibrary\\BankLibrary\\Models\\Deposit.cs",
+              "ToolTip": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Models\\Deposit.cs",
+              "RelativeToolTip": "BankLibrary\\BankLibrary\\Models\\Deposit.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAIBJwBQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T20:03:55.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "TypeProductOffer.cs",
+              "DocumentMoniker": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\TypeProductOffer.cs",
+              "RelativeDocumentMoniker": "BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\TypeProductOffer.cs",
+              "ToolTip": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\TypeProductOffer.cs",
+              "RelativeToolTip": "BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\TypeProductOffer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T19:53:21.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "TypeOfDepodit.cs",
+              "DocumentMoniker": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\TypeOfDepodit.cs",
+              "RelativeDocumentMoniker": "BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\TypeOfDepodit.cs",
+              "ToolTip": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\TypeOfDepodit.cs",
+              "RelativeToolTip": "BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\TypeOfDepodit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T19:52:20.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "TransactionType.cs",
+              "DocumentMoniker": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\TransactionType.cs",
+              "RelativeDocumentMoniker": "BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\TransactionType.cs",
+              "ToolTip": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\TransactionType.cs",
+              "RelativeToolTip": "BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\TransactionType.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T19:51:27.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "TheMethodOfInterestAccrual.cs",
+              "DocumentMoniker": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\TheMethodOfInterestAccrual.cs",
+              "RelativeDocumentMoniker": "BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\TheMethodOfInterestAccrual.cs",
+              "ToolTip": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\TheMethodOfInterestAccrual.cs",
+              "RelativeToolTip": "BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\TheMethodOfInterestAccrual.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T18:54:13.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "FrequencyOfInterestPayments.cs",
+              "DocumentMoniker": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\FrequencyOfInterestPayments.cs",
+              "RelativeDocumentMoniker": "BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\FrequencyOfInterestPayments.cs",
+              "ToolTip": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\FrequencyOfInterestPayments.cs",
+              "RelativeToolTip": "BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\FrequencyOfInterestPayments.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T16:45:13.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "DocumentType.cs",
+              "DocumentMoniker": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\DocumentType.cs",
+              "RelativeDocumentMoniker": "BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\DocumentType.cs",
+              "ToolTip": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\DocumentType.cs",
+              "RelativeToolTip": "BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\DocumentType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T16:44:25.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "CurrencyCode.cs",
+              "DocumentMoniker": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\CurrencyCode.cs",
+              "RelativeDocumentMoniker": "BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\CurrencyCode.cs",
+              "ToolTip": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\CurrencyCode.cs",
+              "RelativeToolTip": "BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\CurrencyCode.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T16:42:59.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "CodeOfTheBankDivision.cs",
+              "DocumentMoniker": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\CodeOfTheBankDivision.cs",
+              "RelativeDocumentMoniker": "BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\CodeOfTheBankDivision.cs",
+              "ToolTip": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\CodeOfTheBankDivision.cs",
+              "RelativeToolTip": "BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\CodeOfTheBankDivision.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T16:39:40.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "BalanceAccountNumberType.cs",
+              "DocumentMoniker": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\BalanceAccountNumberType.cs",
+              "RelativeDocumentMoniker": "BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\BalanceAccountNumberType.cs",
+              "ToolTip": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\BalanceAccountNumberType.cs",
+              "RelativeToolTip": "BankLibrary\\BankLibrary\\Data\\DataForModels\\Enum\\BalanceAccountNumberType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T16:38:47.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "BankLibrary.csproj",
+              "DocumentMoniker": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\BankLibrary.csproj",
+              "RelativeDocumentMoniker": "BankLibrary\\BankLibrary\\BankLibrary.csproj",
+              "ToolTip": "C:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\BankSolution\\BankLibrary\\BankLibrary\\BankLibrary.csproj",
+              "RelativeToolTip": "BankLibrary\\BankLibrary\\BankLibrary.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-09T15:57:15.168Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
